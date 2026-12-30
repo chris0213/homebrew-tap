@@ -1,6 +1,6 @@
 cask "bloomdesk" do
-  version "1.1.1"
-  sha256 "d0b0ead7e48e728562d6755ff05e3aefa16dc197603574df3334cd6eb88918bf"
+  version "1.1.2"
+  sha256 "087db2c3d9f8e7eae2bb3e6ce027a3da64d413e9030957c58ecfe5e8b64cc47a"
 
   url "https://github.com/chris0213/BloomDesk/releases/download/v#{version}/BloomDesk-#{version}-universal.dmg"
   name "BloomDesk"
